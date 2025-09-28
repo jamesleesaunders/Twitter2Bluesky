@@ -1,0 +1,12 @@
+﻿date,text
+15/09/2025  13:45:03,This is an example plain post.
+16/09/2025  13:45,"This is an example post with different date format."
+17/09/2025 13:45:03,"This is an example post with no hashtag."
+18/09/2025 10:24:20, "This is an example #post with a single hashtag."
+19/09/2025 10:24:20,"This is an example #post with a #multiple hashtags."
+20/09/2025 10:24:20,"This is an example post with hashtag at the #end"
+21/09/2025 10:24:20,"This is an example post with hashtag at the #endperiod."
+22/09/2025 10:24:20,"This is an example post with #1 first #2 second not hashtags."
+23/09/2025 10:24:20,"This – is an example #post with… special puréed cafè characters £ and #hashtags"
+24/09/2025 12:45:51,"This is an example post with a #comma, after a #hashtag"
+24/09/2025 12:45:51,"This is an example post with 20°C degrees and a #hashtag"
